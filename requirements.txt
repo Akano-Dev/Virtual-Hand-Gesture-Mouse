@@ -1,0 +1,5 @@
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+pyautogui>=0.9.54
+numpy>=1.21.0
+comtypes>=1.2.0
